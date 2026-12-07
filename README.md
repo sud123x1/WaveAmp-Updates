@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://broad-meadow-9711.sudeera4366.workers.dev/">
+  <a href="https://waveamp.sudeera4366.workers.dev/">
     <img src="https://raw.githubusercontent.com/sud123x1/WaveAmp-Updates/main/og.jpg" alt="Wave Amp - Your music, amplified." width="100%">
   </a>
 </p>
@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/sud123x1/WaveAmp-Updates/releases/latest"><strong>Download for Windows</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://broad-meadow-9711.sudeera4366.workers.dev/"><strong>Website</strong></a>
+  <a href="https://waveamp.sudeera4366.workers.dev/"><strong>Website</strong></a>
 </p>
 
 <p align="center">
@@ -46,8 +46,8 @@ The application source is private. Only release builds and update metadata live 
 
 ## Learn more
 
-- **Website:** https://broad-meadow-9711.sudeera4366.workers.dev/
-- **Feature tour & screenshots:** https://broad-meadow-9711.sudeera4366.workers.dev/#features
+- **Website:** https://waveamp.sudeera4366.workers.dev/
+- **Feature tour & screenshots:** https://waveamp.sudeera4366.workers.dev/#features
 - **Latest download:** https://github.com/sud123x1/WaveAmp-Updates/releases/latest
 - **Contact:** hello@waveamp.com
 
